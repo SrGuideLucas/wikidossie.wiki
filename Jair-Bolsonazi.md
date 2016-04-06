@@ -1,4 +1,121 @@
-<div class="col-sm-9 col-xs-12">
+<html lang="en" ng-app="politico" class="ng-scope"><head><style type="text/css">@charset "UTF-8";[ng\:cloak],[ng-cloak],[data-ng-cloak],[x-ng-cloak],.ng-cloak,.x-ng-cloak,.ng-hide{display:none !important;}ng\:form{display:block;}.ng-animate-block-transitions{transition:0s all!important;-webkit-transition:0s all!important;}</style>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <!--IE 11-->
+        <meta name="msapplication-config" content="none">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="google" content="notranslate">
+
+        <title>Repolitica</title>
+		<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
+		<link href="https://fonts.googleapis.com/css?family=Rokkitt:400,700" rel="stylesheet" type="text/css">
+        
+        <!-- Bootstrap -->
+        <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
+        <link href="/css/repolitica.css" rel="stylesheet">
+        <link href="https://s3.amazonaws.com/prd-repolitica/0static/css/autocomplete-politico.css" rel="stylesheet">
+        <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+        <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+        <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+        <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+        <![endif]-->
+    <style type="text/css">.fb_hidden{position:absolute;top:-10000px;z-index:10001}.fb_reposition{overflow:hidden;position:relative}.fb_invisible{display:none}.fb_reset{background:none;border:0;border-spacing:0;color:#000;cursor:auto;direction:ltr;font-family:"lucida grande", tahoma, verdana, arial, sans-serif;font-size:11px;font-style:normal;font-variant:normal;font-weight:normal;letter-spacing:normal;line-height:1;margin:0;overflow:visible;padding:0;text-align:left;text-decoration:none;text-indent:0;text-shadow:none;text-transform:none;visibility:visible;white-space:normal;word-spacing:normal}.fb_reset>div{overflow:hidden}.fb_link img{border:none}@keyframes fb_transform{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}.fb_animate{animation:fb_transform .3s forwards}
+.fb_dialog{background:rgba(82, 82, 82, .7);position:absolute;top:-10000px;z-index:10001}.fb_reset .fb_dialog_legacy{overflow:visible}.fb_dialog_advanced{padding:10px;-moz-border-radius:8px;-webkit-border-radius:8px;border-radius:8px}.fb_dialog_content{background:#fff;color:#333}.fb_dialog_close_icon{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/yq/r/IE9JII6Z1Ys.png) no-repeat scroll 0 0 transparent;_background-image:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/yL/r/s816eWC-2sl.gif);cursor:pointer;display:block;height:15px;position:absolute;right:18px;top:17px;width:15px}.fb_dialog_mobile .fb_dialog_close_icon{top:5px;left:5px;right:auto}.fb_dialog_padding{background-color:transparent;position:absolute;width:1px;z-index:-1}.fb_dialog_close_icon:hover{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/yq/r/IE9JII6Z1Ys.png) no-repeat scroll 0 -15px transparent;_background-image:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/yL/r/s816eWC-2sl.gif)}.fb_dialog_close_icon:active{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/yq/r/IE9JII6Z1Ys.png) no-repeat scroll 0 -30px transparent;_background-image:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/yL/r/s816eWC-2sl.gif)}.fb_dialog_loader{background-color:#f6f7f8;border:1px solid #606060;font-size:24px;padding:20px}.fb_dialog_top_left,.fb_dialog_top_right,.fb_dialog_bottom_left,.fb_dialog_bottom_right{height:10px;width:10px;overflow:hidden;position:absolute}.fb_dialog_top_left{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/ye/r/8YeTNIlTZjm.png) no-repeat 0 0;left:-10px;top:-10px}.fb_dialog_top_right{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/ye/r/8YeTNIlTZjm.png) no-repeat 0 -10px;right:-10px;top:-10px}.fb_dialog_bottom_left{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/ye/r/8YeTNIlTZjm.png) no-repeat 0 -20px;bottom:-10px;left:-10px}.fb_dialog_bottom_right{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/ye/r/8YeTNIlTZjm.png) no-repeat 0 -30px;right:-10px;bottom:-10px}.fb_dialog_vert_left,.fb_dialog_vert_right,.fb_dialog_horiz_top,.fb_dialog_horiz_bottom{position:absolute;background:#525252;filter:alpha(opacity=70);opacity:.7}.fb_dialog_vert_left,.fb_dialog_vert_right{width:10px;height:100%}.fb_dialog_vert_left{margin-left:-10px}.fb_dialog_vert_right{right:0;margin-right:-10px}.fb_dialog_horiz_top,.fb_dialog_horiz_bottom{width:100%;height:10px}.fb_dialog_horiz_top{margin-top:-10px}.fb_dialog_horiz_bottom{bottom:0;margin-bottom:-10px}.fb_dialog_iframe{line-height:0}.fb_dialog_content .dialog_title{background:#6d84b4;border:1px solid #3a5795;color:#fff;font-size:14px;font-weight:bold;margin:0}.fb_dialog_content .dialog_title>span{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/yd/r/Cou7n-nqK52.gif) no-repeat 5px 50%;float:left;padding:5px 0 7px 26px}body.fb_hidden{-webkit-transform:none;height:100%;margin:0;overflow:visible;position:absolute;top:-10000px;left:0;width:100%}.fb_dialog.fb_dialog_mobile.loading{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/ya/r/3rhSv5V8j3o.gif) white no-repeat 50% 50%;min-height:100%;min-width:100%;overflow:hidden;position:absolute;top:0;z-index:10001}.fb_dialog.fb_dialog_mobile.loading.centered{width:auto;height:auto;min-height:initial;min-width:initial;background:none}.fb_dialog.fb_dialog_mobile.loading.centered #fb_dialog_loader_spinner{width:100%}.fb_dialog.fb_dialog_mobile.loading.centered .fb_dialog_content{background:none}.loading.centered #fb_dialog_loader_close{color:#fff;display:block;padding-top:20px;clear:both;font-size:18px}#fb-root #fb_dialog_ipad_overlay{background:rgba(0, 0, 0, .45);position:absolute;bottom:0;left:0;right:0;top:0;width:100%;min-height:100%;z-index:10000}#fb-root #fb_dialog_ipad_overlay.hidden{display:none}.fb_dialog.fb_dialog_mobile.loading iframe{visibility:hidden}.fb_dialog_content .dialog_header{-webkit-box-shadow:white 0 1px 1px -1px inset;background:-webkit-gradient(linear, 0% 0%, 0% 100%, from(#738ABA), to(#2C4987));border-bottom:1px solid;border-color:#1d4088;color:#fff;font:14px Helvetica, sans-serif;font-weight:bold;text-overflow:ellipsis;text-shadow:rgba(0, 30, 84, .296875) 0 -1px 0;vertical-align:middle;white-space:nowrap}.fb_dialog_content .dialog_header table{-webkit-font-smoothing:subpixel-antialiased;height:43px;width:100%}.fb_dialog_content .dialog_header td.header_left{font-size:12px;padding-left:5px;vertical-align:middle;width:60px}.fb_dialog_content .dialog_header td.header_right{font-size:12px;padding-right:5px;vertical-align:middle;width:60px}.fb_dialog_content .touchable_button{background:-webkit-gradient(linear, 0% 0%, 0% 100%, from(#4966A6), color-stop(.5, #355492), to(#2A4887));border:1px solid #2f477a;-webkit-background-clip:padding-box;-webkit-border-radius:3px;-webkit-box-shadow:rgba(0, 0, 0, .117188) 0 1px 1px inset, rgba(255, 255, 255, .167969) 0 1px 0;display:inline-block;margin-top:3px;max-width:85px;line-height:18px;padding:4px 12px;position:relative}.fb_dialog_content .dialog_header .touchable_button input{border:none;background:none;color:#fff;font:12px Helvetica, sans-serif;font-weight:bold;margin:2px -12px;padding:2px 6px 3px 6px;text-shadow:rgba(0, 30, 84, .296875) 0 -1px 0}.fb_dialog_content .dialog_header .header_center{color:#fff;font-size:16px;font-weight:bold;line-height:18px;text-align:center;vertical-align:middle}.fb_dialog_content .dialog_content{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/y9/r/jKEcVPZFk-2.gif) no-repeat 50% 50%;border:1px solid #555;border-bottom:0;border-top:0;height:150px}.fb_dialog_content .dialog_footer{background:#f6f7f8;border:1px solid #555;border-top-color:#ccc;height:40px}#fb_dialog_loader_close{float:left}.fb_dialog.fb_dialog_mobile .fb_dialog_close_button{text-shadow:rgba(0, 30, 84, .296875) 0 -1px 0}.fb_dialog.fb_dialog_mobile .fb_dialog_close_icon{visibility:hidden}#fb_dialog_loader_spinner{animation:rotateSpinner 1.2s linear infinite;background-color:transparent;background-image:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/yD/r/t-wz8gw1xG1.png);background-repeat:no-repeat;background-position:50% 50%;height:24px;width:24px}@keyframes rotateSpinner{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+.fb_iframe_widget{display:inline-block;position:relative}.fb_iframe_widget span{display:inline-block;position:relative;text-align:justify}.fb_iframe_widget iframe{position:absolute}.fb_iframe_widget_fluid_desktop,.fb_iframe_widget_fluid_desktop span,.fb_iframe_widget_fluid_desktop iframe{max-width:100%}.fb_iframe_widget_fluid_desktop iframe{min-width:220px;position:relative}.fb_iframe_widget_lift{z-index:1}.fb_hide_iframes iframe{position:relative;left:-10000px}.fb_iframe_widget_loader{position:relative;display:inline-block}.fb_iframe_widget_fluid{display:inline}.fb_iframe_widget_fluid span{width:100%}.fb_iframe_widget_loader iframe{min-height:32px;z-index:2;zoom:1}.fb_iframe_widget_loader .FB_Loader{background:url(https://fbstatic-a.akamaihd.net/rsrc.php/v2/y9/r/jKEcVPZFk-2.gif) no-repeat;height:32px;width:32px;margin-left:-16px;position:absolute;left:50%;z-index:4}</style></head>
+    <body data-spy="scroll" data-target="#navbar-example2" style="position:relative">
+        <div style="display:none" id="politicodiv">{"estado":"RJ","politicoid":"jair-bolsonaro"}</div>
+        <!-- ngView:  --><div ng-view="" class="ng-scope"><!-- ngInclude:  --><div ng-include="" src="&quot;/partials/header/main.html&quot;" class="ng-scope">
+<div class="navbar navbar-default navbar-inverse navbar-static-top ng-scope" role="navigation" ng-controller="headerCtrl" ng-show="!widget">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/"><img src="https://s3.amazonaws.com/prd-repolitica/0static/img/icones/nav-logo.png"></a>
+        </div>
+        <div class="navbar-collapse collapse">
+            <form class="navbar-form navbar-left ng-pristine ng-valid" role="search">
+                <div class="form-group">
+                    <input type="text" class="form-control inputBusca ng-pristine ng-valid" placeholder="Encontre qualquer político" ng-model="busca" ng-keypress="keyPress($event)" autocomplete="off">
+                <div id="AutocompleteContainter_5f210" style="position: absolute; z-index: 9999;" class="col-sm-3"><div class="autocomplete-w1"><div class="autocomplete" id="Autocomplete_5f210" style="display: none; max-height: 300px; width: 350px;"></div></div></div></div>
+            </form>
+            <ul class="nav navbar-nav">
+                <li><a href="/#!/teste"><img src="https://s3.amazonaws.com/prd-repolitica/0static/img/icones/nav-teste.png">Teste de compatibilidade</a></li>
+                <li class="active"><a href="/#!/lista"><img src="https://s3.amazonaws.com/prd-repolitica/0static/img/icones/nav-politicos.png">Políticos</a></li>
+            </ul>
+            <ul class="nav navbar-nav navbar-right" ng-show="showLogin">
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Login <span class="caret"></span></a>
+                    <ul class="dropdown-menu" role="menu">
+                        <li><a href="/#!/login">Sou cidadão</a></li>
+                        <li><a href="/#!/loginpolitico">Sou político</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">Cadastrar <span class="caret"></span></a>
+                    <ul class="dropdown-menu" role="menu">
+                        <li><a href="/#!/cadastrocidadao">Sou cidadão</a></li>
+                        <li><a href="/#!/cadastropolitico">Sou político</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="nav navbar-nav navbar-right ng-hide" ng-show="!showLogin">
+                <li><a ng-click="logout()" href="">Sair</a></li>
+            </ul>
+        </div><!--/.nav-collapse -->
+    </div>
+</div></div>
+<div class="fundo-branco ng-scope" ng-show="!widget">
+    <div class="container">
+        <ol class="breadcrumb">
+            <li><a href="/#!/lista">Politicos</a></li>
+            <li ng-show="!!politico.estadocandidatura" class=""><a href="" ng-click="listaEstado()" class="ng-binding">RJ</a></li>
+            <li ng-show="!!cidade" class="ng-hide"><a href="" ng-click="listaCidade()" class="ng-binding"></a></li>
+            <li ng-show="!!politico.partidocandidatura" class=""><a href="" ng-click="listaPartido()" class="ng-binding">PP</a></li>
+            <li class="ng-binding">Jair Bolsonaro</li>
+        </ol>
+    </div>
+</div>
+<div class="fundo-cinza ng-scope" ng-class="{'iframe-alopolitico': widget}">
+    <div class="container">
+        <div class="row">
+        <div class="col-sm-3 col-xs-12">
+            <div class="principal">
+                <img ng-src="https://s3.amazonaws.com/prd-repolitica/jair-bolsonaro_vit2gp_oqf8glkgfm5vqsiyulkh9mj1pobfqgzcigpgo4eglqkah18mo5_hb7yte" class="foto-politico" src="https://s3.amazonaws.com/prd-repolitica/jair-bolsonaro_vit2gp_oqf8glkgfm5vqsiyulkh9mj1pobfqgzcigpgo4eglqkah18mo5_hb7yte">
+                <div class="dados-principais">
+                	<h1 class="ng-binding">Jair Bolsonaro</h1>
+                    <h2 ng-show="showCargoCidade" class="ng-binding">
+                        Deputado Federal, PP<br ng-show="showBrCidade" class="">
+                    	RJ
+                    </h2>
+                    <a href="#!/infoprincipais"><div class="editar"></div></a>
+                </div>
+            </div>
+            <div id="navbar-example2">
+                <ul class="nav hidden-xs indice nav-pills nav-stacked" data-spy="affix" data-offset-top="600" data-offset-bottom="200">
+                    <li class="active"><a href="#candidatura" ng-click="scrollTo('candidatura'); $event.preventDefault()">Candidatura</a></li>
+                    <li><a href="#ideologia" ng-click="scrollTo('ideologia'); $event.preventDefault()">Ideologia</a></li>
+                    <li><a href="#historico" ng-click="scrollTo('historico'); $event.preventDefault()">Histórico</a></li>
+                    <li><a href="#opinioes" ng-click="scrollTo('opinioes'); $event.preventDefault()">Opiniões</a></li>
+                    <li><a ng-show="politico.urlexcelencias" href="#atuacao" ng-click="scrollTo('atuacao'); $event.preventDefault()" class="ng-hide">Atuação</a></li>
+                    <li ng-show="false" class="ng-hide"><a href="#avaliacoes" ng-click="scrollTo('avaliacoes'); $event.preventDefault()">Avaliações</a></li>
+                    <li><a href="#propostas" ng-click="scrollTo('propostas'); $event.preventDefault()">Propostas</a></li>
+                    <li><a href="#videos" ng-click="scrollTo('videos'); $event.preventDefault()">Vídeos</a></li>
+                    <li><a href="#dadospessoais" ng-click="scrollTo('dadospessoais'); $event.preventDefault()">Dados pessoais</a></li>
+                    <li ng-show="false" class="ng-hide"><a href="#similares" ng-click="scrollTo('similares'); $event.preventDefault()">Políticos similares</a></li>
+                </ul>
+            </div>
+
+            <div class="fb-like fb_iframe_widget" style="margin-top: 20px;" data-href="https://www.repolitica.com.br/RJ/jair-bolsonaro" data-layout="button_count" data-action="like" data-show-faces="false" data-share="true" fb-xfbml-state="rendered" fb-iframe-plugin-query="action=like&amp;app_id=327721127316035&amp;container_width=263&amp;href=https%3A%2F%2Fwww.repolitica.com.br%2FRJ%2Fjair-bolsonaro&amp;layout=button_count&amp;locale=pt_BR&amp;sdk=joey&amp;share=true&amp;show_faces=false"><span style="vertical-align: bottom; width: 171px; height: 20px;"><iframe name="f663dc36e0aeb4" width="1000px" height="1000px" frameborder="0" allowtransparency="true" allowfullscreen="true" scrolling="no" title="fb:like Facebook Social Plugin" src="https://www.facebook.com/plugins/like.php?action=like&amp;app_id=327721127316035&amp;channel=https%3A%2F%2Fstaticxx.facebook.com%2Fconnect%2Fxd_arbiter.php%3Fversion%3D42%23cb%3Df2f4658106f26b8%26domain%3Drepolitica.com.br%26origin%3Dhttps%253A%252F%252Frepolitica.com.br%252Ff36f639d6dfdd2c%26relation%3Dparent.parent&amp;container_width=263&amp;href=https%3A%2F%2Fwww.repolitica.com.br%2FRJ%2Fjair-bolsonaro&amp;layout=button_count&amp;locale=pt_BR&amp;sdk=joey&amp;share=true&amp;show_faces=false" style="border: none; visibility: visible; width: 171px; height: 20px;" class=""></iframe></span></div>
+        </div>
+        <div class="col-sm-9 col-xs-12">
         <div ng-show="!textoCandidatura" class="ng-hide">
             <a class="pull-right" href="#!/candidatura">Editar candidatura anterior</a></div>
             <div class="secao" id="candidatura" ng-show="textoCandidatura">
@@ -835,3 +952,107 @@
                     <span ng-show="!$last &amp;&amp; !!editor.nome" class="ng-hide">,</span></span><!-- end ngRepeat: editor in politico.editores --></p>
             </div>
         </div>
+    </div>
+</div>
+
+<!-- ngInclude:  --><div ng-include="" src="&quot;/partials/footer.html&quot;" class="ng-scope">
+<div class="footer ng-scope" ng-show="!widget">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-2">
+                <p>Repolítica</p>
+                <ul>
+                    <li><a href="/#!/sobre">O que é o Repolítica</a></li>
+                    <li><a href="/#!/como-usar">Como usar bem o teste</a></li>
+                    <li><a href="/#!/quem-somos">Quem somos</a></li>
+                    <li><a href="/#!/na-midia">Repolítica na mídia</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-2">
+                <p>Informações</p>
+                <ul>
+                    <li><a href="/#!/contato">Contato</a></li>
+                    <li><a href="/#!/termos-uso">Termos de uso</a></li>
+                    <li><a href="/#!/politicas-privacidade">Política de privacidade</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-2">
+                <p>Outros Projetos</p>
+                <ul>
+                    <li><a href="https://www.alopolitico.com.br">Alô Político</a></li>
+                </ul>
+            </div>
+            <!--
+
+            <div class="col-sm-2">
+                <p>Você é político?</p>
+                <ul>
+                    <li><a href="/#!/cadastropolitico">Complete seu perfil</a></li>
+                    <li><a href="http://www.alopolitico.com.br/#/gerenciador" target="_blank">Gerencie sua campanha com o Alô Político</a></li>
+                </ul>
+            </div>
+            -->
+            <div class="col-sm-4 col-sm-offset-4">
+                <p>Siga o Repolítica</p>
+                <!--
+                <div class="fb-like-box" data-href="http://www.repolitica.com.br" style="background-color: white; display: none"
+                     data-colorscheme="light" data-show-faces="true" data-header="true" data-stream="false" data-show-border="true"></div>
+                -->
+                <iframe src="//www.facebook.com/plugins/likebox.php?href=https%3A%2F%2Fwww.facebook.com%2Frepolitica&amp;width&amp;height=258&amp;colorscheme=dark&amp;show_faces=true&amp;header=false&amp;stream=false&amp;show_border=false&amp;appId=327721127316035" scrolling="no" frameborder="0" style="border:none; overflow:hidden;" allowtransparency="true"></iframe>
+                <ul class="redes" style="display:none">
+                    <li><a href="https://www.facebook.com/repolitica" target="_blank"><img src="/img/rodape/facebook.png"></a></li>
+                    <li><a href="https://www.twitter.com/repolitica" target="_blank"><img src="/img/rodape/twitter.png"></a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div></div></div></div>
+        <script id="facebook-jssdk" src="//connect.facebook.net/pt_BR/all.js#xfbml=1&amp;appId=327721127316035"></script><script async="" src="//www.google-analytics.com/analytics.js"></script><script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+
+        <!--angular-->
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.13/angular.min.js"></script>
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.13/angular-route.min.js"></script>
+
+        <!--async-->
+        <script src="https://s3.amazonaws.com/prd-repolitica/0static/lib/async/async.js"></script>
+
+        <!--underscore-->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.6.0/underscore-min.js"></script>
+
+        <script src="/js/apps/politico.js"></script>
+        <script src="/js/services/server.js"></script>
+        <script src="/js/services/global.js"></script>
+        <script src="/js/services/crossdata.js"></script>
+        <script src="/js/services/input.js"></script>
+        <script src="/js/services/directives.js"></script>
+
+        <!-- controllers -->
+        <script src="/js/controllers/politico.js"></script>
+        <script src="/js/controllers/pergunta.js"></script>
+        <script src="/js/controllers/edicaopolitico.js"></script>
+        <script src="/js/controllers/header.js"></script>
+
+        <!--diacritics-->
+        <script src="https://s3.amazonaws.com/prd-repolitica/0static/lib/diacritics/diacritics.js"></script>
+
+        <!-- Include all compiled plugins (below), or include individual files as needed -->
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+
+        <script src="https://s3.amazonaws.com/prd-repolitica/0static/lib/jquery.autocomplete/jquery.autocomplete.js"></script>
+        <script src="https://s3.amazonaws.com/prd-repolitica/0static/lib/autocomplete.js"></script>
+
+    
+    <script>
+        if (window.location.host.indexOf('localhost') == -1) {
+            (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+                    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+            })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+            ga('create', 'UA-3515634-12', 'auto');
+            ga('send', 'pageview');
+        }
+
+    </script>
+
+<div id="fb-root" class=" fb_reset"><div style="position: absolute; top: -10000px; height: 0px; width: 0px;"><div></div></div><div style="position: absolute; top: -10000px; height: 0px; width: 0px;"><div><iframe name="fb_xdm_frame_https" frameborder="0" allowtransparency="true" allowfullscreen="true" scrolling="no" id="fb_xdm_frame_https" aria-hidden="true" title="Facebook Cross Domain Communication Frame" tabindex="-1" src="https://staticxx.facebook.com/connect/xd_arbiter.php?version=42#channel=f36f639d6dfdd2c&amp;origin=https%3A%2F%2Frepolitica.com.br" style="border: none;"></iframe></div></div></div></body></html>
