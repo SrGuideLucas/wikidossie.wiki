@@ -1,1 +1,1 @@
-https://s3.amazonaws.com/prd-repolitica/jair-bolsonaro_vit2gp_oqf8glkgfm5vqsiyulkh9mj1pobfqgzcigpgo4eglqkah18mo5_hb7yte
+![](https://s3.amazonaws.com/prd-repolitica/jair-bolsonaro_vit2gp_oqf8glkgfm5vqsiyulkh9mj1pobfqgzcigpgo4eglqkah18mo5_hb7yte)
