@@ -1,4 +1,4 @@
-(ht![](http://i.imgur.com/P2EeyRJ.png)
+[](http://i.imgur.com/P2EeyRJ.png)
 
 /////MISSÃO (O QUE É)
 
