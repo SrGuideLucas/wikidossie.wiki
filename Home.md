@@ -9,8 +9,8 @@ Nossa missão é fornecer a sociedade civil maiores subsídios para  escolherem 
 
 ## /////COMO INTEGRAR
 
-<a href=https://temascontemporaneosdotorg.files.wordpress.com/2016/02/apostila_github_v2.pdf>O que é o GitHub e como utilizá-lo</a>
-<a href=https://support.google.com/websearch/answer/134479?hl=pt>Como realizar buscas no Google</a>
+<a href=https://temascontemporaneosdotorg.files.wordpress.com/2016/02/apostila_github_v2.pdf>O que é o GitHub e como utilizá-lo</a></br>
+<a href=https://support.google.com/websearch/answer/134479?hl=pt>Como realizar buscas no Google</a></br>
 
 
 
