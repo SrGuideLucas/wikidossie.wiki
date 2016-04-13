@@ -1,64 +1,13 @@
-<p class="stat-notes"><a class="stat-bubble" href="http://bolsonazi.tumblr.com/post/106600486892/bolsonaro-novamente-na-lista-de-nepotismo-o#notes"><span class="stat-point"></span><em>16 notas</em></a></p>
-				<time datetime="2014-12-30" pubdate=""><a rel="bookmark" href="http://bolsonazi.tumblr.com/post/106600486892/bolsonaro-novamente-na-lista-de-nepotismo-o">Dezembro 30, 2014</a></time>
-			
-			<div class="stat-media-wrapper"><a href="http://bolsonazi.tumblr.com/image/106600486892"><img src="http://45.media.tumblr.com/e77b0adcaa82cca70135e106f534a9a8/tumblr_nhe53bPFCq1u6wyx0o1_500.gif" alt="Bolsonaro novamente na lista de nepotismo&nbsp;– o deputado revelou à reportagem da FSP que os dois &amp;ldquo;Siqueira Valle&amp;rdquo; que empregava eram familiares, mas se recusou a dar o grau de parentesco.
-(Arquivo da FSP - 04/03/2007)"></a></div>
-		</header>
+![](http://bolsonazi.tumblr.com/image/106600486892)
 		<section><p><strong>Bolsonaro novamente na lista de nepotismo&nbsp;</strong>– o deputado revelou à reportagem da FSP que os dois “Siqueira Valle” que empregava eram familiares, mas se recusou a dar o grau de parentesco.</p>
 <p><em>(Arquivo da FSP - 04/03/2007)</em></p></section>
 		<div class="stat-clear"></div>
-		
-				 
-		
-	</article>
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	<article class="stat-photo" id="post-106501664462">
-		<header>
-			
-				<p class="stat-notes"><a class="stat-bubble" href="http://bolsonazi.tumblr.com/post/106501664462/bolsonaro-suspende-lei-de-cotas-no-rio-em-2009-o#notes"><span class="stat-point"></span><em>16 notas</em></a></p>
-				<time datetime="2014-12-29" pubdate=""><a rel="bookmark" href="http://bolsonazi.tumblr.com/post/106501664462/bolsonaro-suspende-lei-de-cotas-no-rio-em-2009-o">Dezembro 29, 2014</a></time>
-			
-			<div class="stat-media-wrapper"><img src="http://49.media.tumblr.com/15d89d421bc41bddb14c17ab0e3dd6bf/tumblr_nhcb1lU1LQ1u6wyx0o1_400.gif" alt="Bolsonaro suspende lei de cotas no Rio –&nbsp;Em 2009 o deputado entrou com um recurso (e conseguiu) suspender a lei estadual de cotas. Porque, para ele, não existe racismo no Brasil e todos têm a mesma oportunidade. A resposta que ele deu a Preta Gil no ano seguinte mostra que ele realmente não é racista.
-(Arquivo FSP 26/05/2009)"></div>
-		</header>
+![](http://49.media.tumblr.com/15d89d421bc41bddb14c17ab0e3dd6bf/tumblr_nhcb1lU1LQ1u6wyx0o1_400.gif)
 		<section><p><strong>Bolsonaro suspende lei de cotas no Rio –&nbsp;</strong>Em 2009 o deputado entrou com um recurso (e conseguiu) suspender a lei estadual de cotas. Porque, para ele, não existe racismo no Brasil e todos têm a mesma oportunidade. A resposta que ele deu a Preta Gil no ano seguinte mostra que ele realmente não é racista.</p>
 <p><em>(Arquivo FSP 26/05/2009)</em></p></section>
 		<div class="stat-clear"></div>
 		
-				 
-		
-	</article>
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	<article class="stat-photo" id="post-106400681887">
-		<header>
-			
-				<p class="stat-notes"><a class="stat-bubble" href="http://bolsonazi.tumblr.com/post/106400681887/a-origem-da-briga-com-a-deputada-maria-do-rosário#notes"><span class="stat-point"></span><em>19 notas</em></a></p>
-				<time datetime="2014-12-28" pubdate=""><a rel="bookmark" href="http://bolsonazi.tumblr.com/post/106400681887/a-origem-da-briga-com-a-deputada-maria-do-rosário">Dezembro 28, 2014</a></time>
-			
-			<div class="stat-media-wrapper"><a href="http://bolsonazi.tumblr.com/image/106400681887"><img src="http://41.media.tumblr.com/c20d31ace7bd5e9d2b54b376eb222308/tumblr_nhaetxMxik1u6wyx0o1_500.png" alt="A origem da briga com a deputada Maria do Rosário -&nbsp;Essa discussão foi gravada em agosto de 2003. Maria do Rosário acusa Jair Bolsonaro de incentivar comportamentos violentos. Bolsonaro, por estupidez ou má fé, deturpa a frase: &amp;ldquo;Grava aí, sou estuprador agora&amp;rdquo;. (Há um erro na transcrição. Maria do Rosário nunca fala &amp;ldquo;É, o senhor é estuprador&amp;rdquo;. Ela responde com vários &amp;ldquo;É! É!&amp;rdquo; Perplexa com a violência do deputado. Então Bolsonaro REPETE A MESMÍSSIMA FRASE DE 2014: &amp;ldquo;JAMAIS ESTUPRARIA VOCÊ, PORQUE VOCÊ NÃO MERECE&amp;rdquo;. E quando ouve que Rosário reagiria ao estupro com uma bofetada, não se intimida: &amp;rsquo;TE DOU OUTRA&amp;quot;.&nbsp;Termina com &amp;ldquo;Vagabunda&amp;rdquo;.
-A entrevista pode ser vista aqui:&nbsp;http://mais.uol.com.br/view/dsirb7h509tj/15309310?types=A&amp;amp;
-(Arquivo da Veja - 19/08/2003. Se você é novo aqui, não pare nesse post - Bolsonaro tem material para ser cassado e incriminado desde de 1987. Leia tudo)"></a></div>
-		</header>
+	![](http://41.media.tumblr.com/c20d31ace7bd5e9d2b54b376eb222308/tumblr_nhaetxMxik1u6wyx0o1_500.png)
 		<section><p><strong>A origem da briga com a deputada Maria do Rosário -&nbsp;</strong>Essa discussão foi gravada em agosto de 2003. Maria do Rosário acusa Jair Bolsonaro de incentivar comportamentos violentos. Bolsonaro, por estupidez ou má fé, deturpa a frase: “Grava aí, sou estuprador agora”. (Há um erro na transcrição. Maria do Rosário nunca fala “É, o senhor é estuprador”. Ela responde com vários “É! É!” Perplexa com a violência do deputado. Então Bolsonaro <strong>REPETE A MESMÍSSIMA FRASE DE 2014:</strong> <strong>“JAMAIS ESTUPRARIA VOCÊ, PORQUE VOCÊ NÃO MERECE</strong>”. E quando ouve que Rosário reagiria ao estupro com uma bofetada, não se intimida: ’<strong>TE DOU OUTRA".&nbsp;</strong>Termina com “<strong>Vagabunda”.</strong></p>
 <p><em>A entrevista pode ser vista aqui:&nbsp;</em><em><a href="http://t.umblr.com/redirect?z=http%3A%2F%2Fmais.uol.com.br%2Fview%2Fdsirb7h509tj%2F15309310%3Ftypes%3DA%26&amp;t=YTE2NGYzNDQ0NGEwMTQ3ZWQ0Nzc3NTczNDM2ZmM2M2RhNWE0ZDczZixZOGVWN3R1ag%3D%3D" target="_blank">http://mais.uol.com.br/view/dsirb7h509tj/15309310?types=A&amp;</a></em></p>
 <p><em>(Arquivo da Veja - 19/08/2003. Se você é novo aqui, não pare nesse post - Bolsonaro tem material para ser cassado e incriminado desde de 1987. Leia tudo)</em></p></section>
