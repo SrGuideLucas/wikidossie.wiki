@@ -14,7 +14,19 @@ Votou em Lula e fez lobby para Aldo Rebelo – prova que o nobre deputado apoia 
 
 (Arquivo FSP - Matéria de 19/12/2002)
 
+
 ![](http://45.media.tumblr.com/8fcaf3afb1673037bf5d5ebeb3a20377/tumblr_nh33b5XDlj1u6wyx0o1_500.gif)
+
 Homofobia declarada - Em 2002 Bolsonaro começou a se colocar como principal opositor contra qualquer direito aos homossexuais. Esse foi o primeiro ataque violento, destaque para a frase: “NÃO VOU COMBATER NEM DISCRIMINAR, MAS SE EU VIR DOIS HOMENS SE BEIJANDO NA RUA, EU VOU BATER”. Se isso não é discurso de ódio e incitação à violência, não sei mais o que pode ser.
 
 (Arquivo da FSP 19/05/2002)
+
+
+![](http://40.media.tumblr.com/e7ca4ac0d785ad2481c327791f0c685e/tumblr_nh1of35XNc1u6wyx0o1_500.png)
+Bolsonaro pede o FUZILAMENTO de FHC – o parlamentar já tinha defendido tantos assassinatos, não é mesmo? Por que não propor o assassinato do Presidente da República? Ele nunca foi punido.
+
+(Arquivo da FSP 30/12/99)
+
+
+## DOCUMENTOS PÚBLICOS
+<a href="https://github.com/rafakio/wikidossie/blob/master/MSC%20373.pdf">Projeto de Lei Parlamentar</a>
